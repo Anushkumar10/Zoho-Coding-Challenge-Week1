@@ -19,3 +19,26 @@ week 1 Python programming practice and baseline results for Zoho Challenge 22
 - Practiced basic Python programming.
 - Executed programs using Jupyter Notebook.
 - Practiced conditional statements and loops.
+
+
+## Student Marks Calculator - Sample Output
+
+```text
+Enter student name: Anush
+Enter marks for subject 1: 90
+Enter marks for subject 2: 85
+Enter marks for subject 3: 80
+
+Student Name: Priya
+Total Marks: 255
+Average: 85.0
+Grade: B
+
+Countdown:
+5
+4
+3
+2
+1
+Calculation Completed!
+```
